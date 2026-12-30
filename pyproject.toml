@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youngchow9-rivalsearch"
+version = "0.1.0rc1"
+description = "Supervised multi-stage financial retrieval for FiQA2018"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=1.26,<2", "torch>=2.7.0a0,<2.8", "transformers==4.57.3"]
+
+[tool.setuptools]
+packages = ["rival_search"]
+
+[tool.setuptools.package-data]
+rival_search = ["*.json", "*.npz", "*.md"]
